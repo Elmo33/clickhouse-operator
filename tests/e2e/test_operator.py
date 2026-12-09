@@ -168,7 +168,7 @@ def test_010006(self):
     create_shell_namespace_clickhouse_template()
 
     old_version = "clickhouse/clickhouse-server:24.8"
-    new_version = "clickhouse/clickhouse-server:25.3"
+    new_version = "altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya"
     chi = "test-006"
 
     with Then(f"Start CHI with version {old_version}"):
@@ -209,7 +209,7 @@ def test_010006_2(self):
     create_shell_namespace_clickhouse_template()
 
     old_version = "clickhouse/clickhouse-server:25.3"
-    new_version = "clickhouse/clickhouse-server:25.8"
+    new_version = "altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya"
     chi = "test-006-2"
 
     with Then(f"Start CHI with version {old_version}"):
@@ -5162,8 +5162,8 @@ def test_010042_2(self):
         )
 
     version_1 = "24.8"
-    version_2 = "25.3"
-    version_3 = "25.8"
+    version_2 = "26.8"
+    version_3 = "26.8"
 
     with Then("CHI version is " + version_1):
         ver = clickhouse.query(chi, "select version()")
@@ -5913,7 +5913,7 @@ def test_010054(self):
     chi = yaml_manifest.get_name(util.get_full_path("manifests/chi/test-006-ch-upgrade-1.yaml"))
 
     old_version = "clickhouse/clickhouse-server:24.8"
-    new_version = "clickhouse/clickhouse-server:25.3"
+    new_version = "altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya"
     with Then(f"Start CHI with version {old_version}"):
         kubectl.create_and_check(
             manifest="manifests/chi/test-006-ch-upgrade-1.yaml",
@@ -7927,7 +7927,7 @@ def test_010083(self):
     healthy_pod = f"chi-{chi}-{cluster}-0-1-0"
     good_version = current().context.clickhouse_version
     broken_version = "clickhouse/clickhouse-server:26.3-broken"
-    new_version = "clickhouse/clickhouse-server:26.3"
+    new_version = "altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya"
 
     with Given("A 1-shard / 2-replica CHI"):
         kubectl.create_and_check(
@@ -8046,7 +8046,7 @@ def test_010083_1(self):
     protected_sts = f"chi-{chi}-{cluster}-0-1"
     sibling_pods = [f"chi-{chi}-{cluster}-1-0-0", f"chi-{chi}-{cluster}-1-1-0"]
     good_version = "clickhouse/clickhouse-server:24.3"
-    new_version = "clickhouse/clickhouse-server:26.3"
+    new_version = "altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya"
 
     with Given("A 2-shard / 2-replica CHI, all hosts on the same good image"):
         kubectl.create_and_check(
@@ -10514,7 +10514,7 @@ def cleanup_chis(self):
 
 
 @TestModule
-@Name("e2e.test_operator")
+@Name("test_operator")
 @Requirements(RQ_SRS_026_ClickHouseOperator_CustomResource_APIVersion("1.0"),
               RQ_SRS_026_ClickHouseOperator("1.0"))
 def test(self):

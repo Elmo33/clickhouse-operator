@@ -15,9 +15,9 @@ spec:
         spec:
           containers:
             - name: clickhouse-pod
-              image: altinity/clickhouse-server:25.8.28.10001.altinitystable
+              image: altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya
             - name: readiness-flap
-              image: altinity/clickhouse-server:25.8.28.10001.altinitystable
+              image: altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya
               command:
                 - "/bin/bash"
                 - "-c"

@@ -19,7 +19,7 @@ spec:
         spec:
           containers:
             - name: clickhouse-pod
-              image: clickhouse/clickhouse-server:26.3
+              image: altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya
   configuration:
     clusters:
       - name: default

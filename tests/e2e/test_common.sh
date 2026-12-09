@@ -71,7 +71,8 @@ PRELOAD_IMAGES_ALL=(
     "clickhouse/clickhouse-server:26.3"
     "clickhouse/clickhouse-server:latest"
     # Altinity builds (default stable template + FIPS)
-    "altinity/clickhouse-server:25.8.28.10001.altinitystable"  # default clickhouse_template
+    "altinity/clickhouse-server:25.8.28.10001.altinitystable"  # upgrade source (test-035) and fips decoy retag
+    "altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya"  # default clickhouse_template
     "altinity/clickhouse-server:25.3.8.30001.altinityfips"     # FIPS CHI (e.g. manifests/chk/test-020008-chi-fips.yaml)
     # ClickHouse Keeper versions
     "clickhouse/clickhouse-keeper:25.3"

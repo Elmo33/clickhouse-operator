@@ -17,7 +17,7 @@ spec:
         spec:
           containers:
             - name: clickhouse-pod
-              image: altinity/clickhouse-server:25.8.28.10001.altinitystable            
+              image: altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya            
               env:
                 - name: TEST_ENV_FROM_CHIT_1
                   value: TEST_ENV_FROM_CHIT_1_VALUE

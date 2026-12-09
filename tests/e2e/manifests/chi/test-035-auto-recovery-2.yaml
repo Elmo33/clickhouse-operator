@@ -15,7 +15,7 @@ spec:
         spec:
           containers:
             - name: clickhouse-pod
-              image: clickhouse/clickhouse-server:26.3 # Upgrade from altinity stable 25.8
+              image: altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya # Upgrade from altinity stable 25.8
               # sleep 90s before starting clickhouse — forces reconcile to time out
               # and abort, but pod becomes Ready shortly after. Operator should
               # auto-recover reconcile once pod is Ready.

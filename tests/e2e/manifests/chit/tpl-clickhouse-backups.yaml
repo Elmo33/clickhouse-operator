@@ -25,7 +25,7 @@ spec:
             fsGroup: 101
           containers:
             - name: clickhouse-pod
-              image: clickhouse/clickhouse-server:25.8
+              image: altinityinfra/clickhouse-server:0-26.8.39.20001.altinityantalya
               command:
                 - clickhouse-server
                 - --config-file=/etc/clickhouse-server/config.xml
